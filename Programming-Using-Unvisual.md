@@ -14,6 +14,15 @@ When you first [open Unvisual](http://localhost:8000) (click that link if you ha
 
 Let's have a look inside loop number one. If you press the down arrow key, then you will select loop number one instead of the tempo, which is the first option in the menu. To select loop number one and have a look at the musical instructions inside it, press the right arrow key.
 
-Now we're looking at a different menu: the list of musical instructions in loop number one. You can press up and down to have a look through the different instructions. At the moment, there should be two different instructions - one that says `play`, and another that says `sleep`. We'll find out properly what these do later, but for now all you need to know is that the `play` instruction is telling the computer to play a note.
+<!--- if the default code changes, this will need changing -->
+Now we're looking at a different menu: the list of musical instructions in loop number one. You can press up and down to have a look through the different instructions. At the moment, there should be two different instructions - one that says `play`, and another that says `sleep`. We'll find out properly what these do later, but for now all you need to know is that the `play` instruction is telling the computer to play a note and that the `sleep` instruction is telling the computer to wait a bit before following the next instruction.
+
+If you remember, the computer will keep following the instructions in a loop over and over again. What do you think repeating a `play` and then a `sleep` again and again will sound like? To listen to the code, all you have to do is press enter, and it will all play, so try that now and have a listen! Press * to stop it from playing, if you want.
+
+### Editing the code
+
+Let's change which note is played. If you use the arrow keys to select the `play` instruction, you can press the right arrow key to have a look at the different options for that instruction. We'll find out what all the options are for later, but for now all you need to know is that the first one, `note`, is the pitch of the note.
+
+If you select `note` with the arrow keys, and press the right arrow key, you can use the up or down arrow keys to choose a new note to play. To hear what your new note sounds like, press enter (as always). Press the left arrow key to go back to the list of options for the `play` instruction, if you like.
 
 <!--- is this here? -->
