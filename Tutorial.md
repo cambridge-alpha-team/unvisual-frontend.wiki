@@ -1,4 +1,8 @@
-## Navigation
+# Tutorial
+
+If you've never used Unvisual before, this page teaches you step by step how it works. It assumes that you don't know anything about programming, so give it a try!
+
+### Navigation
 
 To navigate your code in Unvisual, you use a series of menus. It works a bit like folders for storing files in on your computer: you might have a folder where you keep all your documents, and in that folder you might have different folders for different things (maybe one for work, one for your music, one for games), and in those folders you might have the files that you need.
 
@@ -23,6 +27,10 @@ If you remember, the computer will keep following the instructions in a loop ove
 
 Let's change which note is played. If you use the arrow keys to select the `play` instruction, you can press the right arrow key to have a look at the different options for that instruction. We'll find out what all the options are for later, but for now all you need to know is that the first one, `note`, is the pitch of the note.
 
-If you select `note` with the arrow keys, and press the right arrow key, you can use the up or down arrow keys to choose a new note to play. To hear what your new note sounds like, press enter (as always). Press the left arrow key to go back to the list of options for the `play` instruction, if you like.
+If you select `note` with the arrow keys, and press the right arrow key, you can use the up or down arrow keys to choose a new note to play. To hear what your new note sounds like, press enter (as always), and to stop it playing, press *.
 
-<!--- is this here? -->
+Now that you know how to change the options for an instruction, maybe see if you can try and change the length of the `sleep` instruction. If you manage this, maybe you could try using the arrow keys (remember left goes back to the previous menu) to go back to the main menu and change the tempo.
+
+### Adding new code
+
+It's good to be able to change the options for an instruction, but if you only ever have one `play` and one `sleep`, your music isn't going to be that exciting! Let's try adding some more musical instructions.
