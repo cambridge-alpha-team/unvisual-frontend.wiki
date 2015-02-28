@@ -34,3 +34,9 @@ Now that you know how to change the options for an instruction, maybe see if you
 ### Adding new code
 
 It's good to be able to change the options for an instruction, but if you only ever have one `play` and one `sleep`, your music isn't going to be that exciting! Let's try adding some more musical instructions.
+
+Use the arrow keys to navigate to the list of instructions in loop number one. If you press the down arrow key to navigate to the bottom of the loop, then the instruction you add will be put at the end of the loop. Then, to add a musical instruction, press the plus key. You'll be give a list of different types of musical instruction to choose from - perhaps choose play for now (press the right arrow key to select), to add an extra note to the loop. As always, press enter to here what your code sounds like!
+
+The music might not sound how you expect it to. If the instructions for loop number one are a `play`, then a `sleep`, then a `play`, you might have been expecting to hear two beeps being played one after the other. However, as soon as the computer has done the last instruction in a loop, it goes straight back to the top of the loop and starts again straight away. If the last instruction is a `play`, and the first one is too, then the computer will play them straight after each other. It does this so quickly, in fact, that it sounds like they're playing at the same time.
+
+If you don't want them to play at the same time, try adding a `sleep` instruction at the end of the loop.
