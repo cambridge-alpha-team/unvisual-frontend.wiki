@@ -39,4 +39,17 @@ Use the arrow keys to navigate to the list of instructions in loop number one. I
 
 The music might not sound how you expect it to. If the instructions for loop number one are a `play`, then a `sleep`, then a `play`, you might have been expecting to hear two beeps being played one after the other. However, as soon as the computer has done the last instruction in a loop, it goes straight back to the top of the loop and starts again straight away. If the last instruction is a `play`, and the first one is too, then the computer will play them straight after each other. It does this so quickly, in fact, that it sounds like they're playing at the same time.
 
-If you don't want them to play at the same time, try adding a `sleep` instruction at the end of the loop.
+If you don't want them to play at the same time, try adding a `sleep` instruction at the end of the loop. The `sleep` instruction tells the computer to wait before going back to the top of the loop, so the notes should sound at different times.
+
+### Adding a new loop
+
+Having the computer go round one loop of musical instructions is good, but it might be more exciting if we had than one of these loops going on at a time. Let's try to add a new loop!
+
+Use the arrow keys (particularly the left one) to go back to the main list - the one which at the moment probably has just the option to adjust the tempo, and loop number one of instructions. To add a new loop, just press the plus key, as if you were adding a new instruction, and instead choose `loop` from the list.
+
+There should now be a loop number two, containing some default code for you to edit so that it sounds as you want it to sound. You can look at and change the instructions in loop number two in exactly the same way as you did for loop number one. Now, when you press enter to listen to the music, the computer will go through the instructions in both loops at the same time, separately and independently! It's like the loops are the instructions for two different instruments in a band.
+
+You can add as many loops as you like in exactly the same way - just go to the list of loops, and press plus.
+
+### Deleting things
+
