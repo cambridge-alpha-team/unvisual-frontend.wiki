@@ -55,7 +55,7 @@ If you don't want them to play at the same time, try adding a `sleep` instructio
 
 Having the computer go round one loop of musical instructions is good, but it might be more exciting if we had than one of these loops going on at a time. Let's try to add a new loop!
 
-Use the arrow keys (particularly the left one) to go back to the main list - the one which at the moment probably has just the option to adjust the tempo, and loop number one of instructions. To add a new loop, just press the plus key, as if you were adding a new instruction, and instead choose `loop` from the list.
+Use the arrow keys (particularly the left one) to go back to the main list - the one which at the moment probably has just the option to adjust the tempo, and loop number one of instructions. To add a new loop, just press the plus key, as if you were adding a new instruction, say that you want to add something *after* the current loop, and choose `loop` from the list of things to add.
 
 There should now be a loop number two, containing some default code for you to edit so that it sounds as you want it to sound. You can look at and change the instructions in loop number two in exactly the same way as you did for loop number one. Now, when you press enter to listen to the music, the computer will go through the instructions in both loops at the same time, separately and independently! It's like the loops are the instructions for two different instruments in a band.
 
