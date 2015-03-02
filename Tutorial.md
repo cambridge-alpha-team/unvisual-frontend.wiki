@@ -11,6 +11,7 @@ If you've never used Unvisual before, this page teaches you step by step how it 
 * [Adding new code](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-new-code)
 * [Adding a new loop](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-a-new-loop)
 * [Deleting things](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#deleting-things)
+* [Undeleting things]((http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#undeleting-things)
 
 ### Navigation
 
@@ -62,3 +63,11 @@ There should now be a loop number two, containing some default code for you to e
 You can add as many loops as you like in exactly the same way - just go to the list of loops, and press plus.
 
 ### Deleting things
+
+Now you know how to add new loops and musical instructions, but what if you change your mind and decide you don't them any more? It's quite simple: to delete the thing that's selected, all you have to do is press the minus key.
+
+### Undeleting things
+
+Now you know how to delete loops and musical instructions, but what if you change your mind and decided you didn't actually want to delete the thing you just deleted? It's quite simple: just use the normal undo key combination (`control+z` on some computers, `command+z` on others).
+
+In fact, you can use this key combination to undo as many things as you like! And just as you might expect, you can redo anything that you've undone: just use the key combination of `control+y` (or `command+y`).
