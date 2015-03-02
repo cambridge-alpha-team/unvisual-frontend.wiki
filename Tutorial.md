@@ -1,5 +1,3 @@
-# Tutorial
-
 If you've never used Unvisual before, this page teaches you step by step how to use it. It assumes that you don't know anything about programming, so give it a try!
 
 ### Contents
