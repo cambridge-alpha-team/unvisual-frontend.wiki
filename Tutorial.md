@@ -1,6 +1,6 @@
 # Tutorial
 
-If you've never used Unvisual before, this page teaches you step by step how it works. It assumes that you don't know anything about programming, so give it a try!
+If you've never used Unvisual before, this page teaches you step by step how to use it. It assumes that you don't know anything about programming, so give it a try!
 
 ### Contents
 
@@ -11,7 +11,8 @@ If you've never used Unvisual before, this page teaches you step by step how it 
 * [Adding new code](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-new-code)
 * [Adding a new loop](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-a-new-loop)
 * [Deleting things](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#deleting-things)
-* [Undeleting things]((http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#undeleting-things)
+* [Undeleting things](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#undeleting-things)
+* [Experimenting and Live Coding](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#experimenting-and-live-coding)
 
 ### Navigation
 
@@ -71,3 +72,14 @@ Now you know how to add new loops and musical instructions, but what if you chan
 Now you know how to delete loops and musical instructions, but what if you change your mind and decided you didn't actually want to delete the thing you just deleted? It's quite simple: just use the normal undo key combination (`control+z` on some computers, `command+z` on others).
 
 In fact, you can use this key combination to undo as many things as you like! And just as you might expect, you can redo anything that you've undone: just use the key combination of `control+y` (or `command+y`).
+
+
+### Experimenting and Live Coding
+
+That's all you need to really know to start having fun and making interesting music! You might have noticed that there are other things you can add when you press plus, and other options for some instructions which you can change - those are explained on other pages in this wiki, or you can just try adding or changing them and seeing what happens.
+
+The idea of this project is that you can use Unvisual to make music as easily as possible. A new way of performing music that has started to become popular is called "Live Coding". A performer (or group of performers) uses a language like Unvisual to build up music from nothing, in front of a live audience. After you've practised making music for a while, maybe you could have a go at showing a couple of friends or family members!
+
+The one extra thing that you might like to know to help you with this is that if you press enter without stopping the music by pressing * first, then the musical instructions are updated for each loop *as the computer is following them*, so that there is no break in the music when you make a change.
+
+Have fun!
