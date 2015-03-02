@@ -2,7 +2,7 @@ This is a hopefully concise but complete summary of what every instruction in Un
 
 ### Play
 
-The `play` instruction plays a note. It has three options:
+The `play` instruction plays a note. It has three parameters:
 
 * `note` controls the pitch of the note: the higher the number, the higher the note. 
 * `volume` controls how loud the note will be played.
