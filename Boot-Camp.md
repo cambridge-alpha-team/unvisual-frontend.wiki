@@ -1,5 +1,3 @@
-# Boot Camp
-
 If you know a fair bit about programming already, but are new to Unvisual, this page covers the basics of what you need to know to get going as quickly as possible.
 
 ### Layout of the program
