@@ -2,6 +2,16 @@
 
 If you've never used Unvisual before, this page teaches you step by step how it works. It assumes that you don't know anything about programming, so give it a try!
 
+### Contents
+
+* [Contents](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#contents)
+* [Navigation](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#navigation)
+* [Your first sounds](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#your-first-sounds)
+* [Editing the code](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#editing-the-code)
+* [Adding new code](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-new-code)
+* [Adding a new loop](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#adding-a-new-loop)
+* [Deleting things](http://github.com/cambridge-alpha-team/unvisual-frontend/wiki/Tutorial#deleting-things)
+
 ### Navigation
 
 To navigate your code in Unvisual, you use a series of menus. It works a bit like folders for storing files in on your computer: you might have a folder where you keep all your documents, and in that folder you might have different folders for different things (maybe one for work, one for your music, one for games), and in those folders you might have the files that you need.
@@ -52,4 +62,3 @@ There should now be a loop number two, containing some default code for you to e
 You can add as many loops as you like in exactly the same way - just go to the list of loops, and press plus.
 
 ### Deleting things
-
