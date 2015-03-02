@@ -1,5 +1,3 @@
-# Univisual Instruction Types
-
 This is a hopefully concise but complete summary of what every instruction in Unvisual does, and what all the options for each instruction mean.
 
 ### Play
