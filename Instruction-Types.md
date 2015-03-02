@@ -18,7 +18,7 @@ The `sleep` instruction delays the computer from running the next instruction by
 
 The `effect` instruction tells the computer to use a certain special effect when following the list instructions included within the effect. The different types of effect are `echo`, `distortion` and `wobble`, which all do exactly what you think they do.
 
-Again, you might notice that in the Sonic Pi code, the actual instruction is `with_fx do ... end`. That's because that is the exact wording you have to use to make Sonic Pi understand what you mean.
+Again, you might notice that in the Sonic Pi code, the actual instruction is `with_fx do ... end`, which is the exact wording you have to use to make Sonic Pi understand what you mean.
 
 ### Change sound
 
